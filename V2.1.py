@@ -140,7 +140,7 @@ class Application:
         col=-1
         while True:
             try:
-                col=int(input("enter valid column no. to drop chip: "))
+                col=int(input("enter valid column no. to drop chip: "))-1
                 if col>=0 and col<len(Board.board[0]):
                     break
                 else:
@@ -156,7 +156,7 @@ class Application:
         col=-1
         while True:
             try:
-                col=int(input("enter valid column no. to drop chip: "))
+                col=int(input("enter valid column no. to drop chip: "))-1
                 if col>=0 and col<len(Board.board[0]):
                     break
                 else:
